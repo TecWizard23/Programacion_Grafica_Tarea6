@@ -1,13 +1,100 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+/* Fondo general */
+.app-container {
+  font-family: "Poppins", sans-serif;
+  background-color: #1c1c1c;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* Header */
+.header {
+  background: linear-gradient(90deg, #e74c3c, #8e44ad);
+  padding: 20px;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: white;
+  text-transform: uppercase;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+/* Grid estilo cartelera */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 30px;
+  flex: 1;
+}
+
+/* Tarjetas */
+.card {
+  background: #2c2c2c;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.6);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.08);
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.8);
+}
+
+.card-image {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+}
+
+/* Contenido */
+.card-body {
+  padding: 15px;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #f1c40f;
+  text-align: center;
+}
+
+.card-description {
+  font-size: 0.95rem;
+  color: #ddd;
+  margin-bottom: 15px;
+  text-align: justify;
+  max-height: 80px;
+  overflow: hidden;
+}
+
+/* Botón */
+.card-button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #e67e22, #d35400);
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.card-button:hover {
+  background: linear-gradient(90deg, #d35400, #e67e22);
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 15px;
+  background: #111;
+  font-size: 0.9rem;
+  color: #bbb;
 }
